@@ -1,0 +1,15 @@
+# no configs, weights, data, or run outputs in this repository
+configs/
+runs/
+logs/
+claims/
+lists/
+splits/
+queue.txt
+*.h5
+*.keras
+*.npz
+*.pkl
+__pycache__/
+*.pyc
+__autograph_generated_file*.py
